@@ -1,0 +1,11 @@
+bin/
+obj/
+out/
+artifacts/
+.vs/
+.vscode/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+*.log

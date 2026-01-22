@@ -1,0 +1,12 @@
+{
+  "guid": "f7b6ad5c-a7d8-4dd6-8b20-0b730b7f12b9",
+  "name": "Menu Links",
+  "description": "Adds configurable custom links to the Jellyfin UI.",
+  "overview": "Adds configurable custom links to the Jellyfin UI (header/side).",
+  "owner": "Jchasa",
+  "category": "General",
+  "targetAbi": "10.11.0.0",
+  "timestamp": "2026-01-06T02:25:53",
+  "version": "1.0.0.0",
+  "imageUrl": "icon.png"
+}
